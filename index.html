@@ -7,6 +7,14 @@
   <meta name="description" content="Portfolio of Rila Maharjan, a Computer Engineering student in Lalitpur, Nepal.">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+    <style>
+    html.dark { --bg: #101815; --ink: #e6efec; --line: #2c403a; --rose: #ff8aab; }
+    html.dark body { background: #101815; color: #e6efec; }
+    html.dark header { background: #0a2e2a; }
+    html.dark h2 { color: #8fd3c4; }
+    html.dark .button { background: #b3204d; color: #fff; }
+    html.dark input, html.dark textarea { background: #17231f; color: #e6efec; }
+  </style>
 </head>
 <body>
   <header>
@@ -82,6 +90,7 @@
   </main>
 
   <footer>© <span id="year"></span> Rila Maharjan</footer>
+  <button id="themeBtn" type="button" onclick="this.textContent = document.documentElement.classList.toggle('dark') ? 'Light mode' : 'Dark mode'" style="position:fixed; right:16px; bottom:20px; z-index:100; padding:8px 14px; border:0; border-radius:6px; background:#0f4c45; color:#fff; cursor:pointer;">Dark mode</button>
   <script src="script.js"></script>
 </body>
 </html>
